@@ -972,13 +972,17 @@ class UnitSpherePointset(Mesh):
             'openmc.UnitSpherePointset in the model before initializing it '
             'instead.')
 
+class UnitSphereTriangularMesh(Mesh):
+    pass
+
 _MESH_TYPE_MAP = {
     'regular': RegularMesh,
     'rectilinear': RectilinearMesh,
     'cylindrical': CylindricalMesh,
     'spherical': SphericalMesh,
     'unstructured': UnstructuredMesh,
-    'angular_pointset': UnitSpherePointset
+    'angular_pointset': UnitSpherePointset,
+    'angular_triangular': UnitSphereTriangularMesh
 }
 
 
